@@ -1,5 +1,35 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: pubmed:43073266
+  title: Genetic and multi-omic insights into inflammation and metabolism in a French
+    Polynesian cohort.
+  authors:
+  - Tristan Pascart
+  - Iman Hamid
+  - Anne-Katrin Emde
+  - Olivia A Gray
+  - Jaye Moors
+  - "Baptiste G\xE9rard"
+  - Melissa Hendershott
+  - Sarah LeBaron von Baeyer
+  - Vehia Wheeler
+  - Mathilde Boissel
+  - Erwan Oehler
+  - "Val\xE9rie Chune"
+  - Thomas Bardin
+  - Cristian Preda
+  - Megan Leask
+  - Laura Yerges-Armstrong
+  - Kaja A Wasik
+  - Keolu Fox
+  - Tony R Merriman
+  - Stephane E Castel
+  publisher: Nature communications
+  date: '2026-10-24'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/43073266
+  term: Leask, MEGAN[Author]
+  plugin: pubmed.py
+  file: pubmed.yaml
 - id: pubmed:41264820
   title: "Misclassified latent autoimmune diabetes in adults within M\u0101ori and\
     \ Pacific adults with type 2 diabetes in Aotearoa New Zealand."
